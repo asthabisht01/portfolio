@@ -16,7 +16,7 @@ import { Contact } from './sections/Contact'
 export { Footer } from './sections/Footer'
 
 const Strip = () => (
-  <div className="zone-a bg-bg py-2">
+  <div className="zone-a bg-bg py-2 [overflow-x:clip]">
     <Marquee items={marquee} tilt={-2} tone="accent" />
   </div>
 )

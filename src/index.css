@@ -171,6 +171,8 @@ html {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   scroll-padding-top: 5rem;
+  /* Nothing may widen the page on phones (mobile browsers zoom out to fit it). */
+  overflow-x: clip;
 }
 html.lenis,
 html.lenis body {

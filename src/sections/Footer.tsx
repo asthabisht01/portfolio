@@ -49,7 +49,7 @@ export function Footer() {
           </nav>
         </div>
 
-        <p ref={word} aria-hidden="true" className="t-heavy relative mt-16 select-none whitespace-nowrap text-[clamp(4rem,16.2vw,16rem)] !leading-[0.8]">
+        <p ref={word} aria-hidden="true" className="t-heavy relative mt-16 select-none whitespace-nowrap text-[clamp(2.5rem,16.2vw,16rem)] !leading-[0.8]">
           {letters.map((c, i) => (
             <span key={i} className="inline-block overflow-hidden pb-[0.06em] align-bottom">
               <span

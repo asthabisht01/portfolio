@@ -26,7 +26,7 @@ function Check({ i }: { i: number }) {
 /** The 30-second version: a silk sheet hung from a rod on the navy wall. */
 export function RecruiterTLDR() {
   return (
-    <section id="tldr" aria-labelledby="tldr-title" className="zone-a relative z-[4] bg-bg px-4 pb-24 pt-20 md:pb-32 md:pt-24">
+    <section id="tldr" aria-labelledby="tldr-title" className="zone-a relative z-[4] bg-bg px-4 pb-24 [overflow-x:clip] pt-20 md:pb-32 md:pt-24">
       <Hearts seed={2} />
       <div className="relative mx-auto max-w-4xl">
         <div aria-hidden="true" className="hamster-swing absolute -right-[4.6rem] -top-[1.15rem] z-30 hidden w-[4.5rem] md:block">
