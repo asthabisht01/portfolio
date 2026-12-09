@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# TODO after deploying: add  Sitemap: https://YOUR-DOMAIN/sitemap.xml  (optional)
