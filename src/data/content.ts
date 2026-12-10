@@ -27,8 +27,8 @@ export const person = {
     heroSmall: asset('astha-480.webp'),
     heroFallback: asset('astha.jpg'),
     heroAlt: 'Portrait of Astha Bisht smiling in a garden, wearing a black jacket',
-    candid: asset('astha-candid.webp'),
-    candidAlt: 'Astha Bisht smiling under fairy lights at an evening event',
+    candid: asset('astha-trophy.webp'),
+    candidAlt: 'Astha Bisht smiling on campus at night, holding up her trophy',
   },
 }
 

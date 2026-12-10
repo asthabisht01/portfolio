@@ -101,7 +101,7 @@ export function Beyond() {
             </div>
             <figure data-reveal="scale" style={{ ['--r' as string]: '5deg' }} className="relative z-10 mx-auto -mt-2 w-52 bg-[#f5f1ea] p-3 pb-12 text-ink shadow-2xl md:-mt-6 md:mr-6 md:w-56">
               <span aria-hidden="true" className="absolute -top-3 left-1/2 h-7 w-24 -translate-x-1/2 -rotate-3 bg-orchid/60" />
-              <img src={person.photo.candid} alt={person.photo.candidAlt} loading="lazy" decoding="async" width={420} height={390} className="aspect-[42/39] w-full object-cover" />
+              <img src={person.photo.candid} alt={person.photo.candidAlt} loading="lazy" decoding="async" width={480} height={600} className="aspect-[4/5] w-full object-cover" />
               <figcaption className="absolute bottom-3 left-0 right-0 text-center font-hand text-2xl">{sport.photoCaption}</figcaption>
             </figure>
           </div>
